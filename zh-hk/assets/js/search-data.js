@@ -123,6 +123,17 @@ ninja.data = [{
             window.location.href = "/zh-hk/blog/2026/invited-THU/";
           
         },
+      },{id: "post-invited-seminar-epsilon-near-zero-photonics-crossroad-of-multidisciplinary-research",
+        
+          title: '[Invited Seminar] Epsilon-Near-Zero Photonics: Crossroad of Multidisciplinary Research <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
+        
+        description: "an invited seminar at the Institute of Data and Information, SIGS, Tsinghua University",
+        section: "博文",
+        handler: () => {
+          
+            window.open("https://mp.weixin.qq.com/s/KdygsinY4tyHCDKRpBTreQ", "_blank");
+          
+        },
       },{id: "post-學術工具-l-39-acaradar項目",
         
           title: "[學術工具] L&#39;AcaRadar項目",
@@ -542,14 +553,11 @@ ninja.data = [{
           section: "新聞",},{id: "news-擔任piers-2026學術會議分會場-session-組織者与主席-near-zero-index-photonics-physics-devices-and-applications-piers-2026-中國江蘇蘇州-分會場信息-共同組織者-北京大學-李倩-副教授",
           title: '擔任PIERS 2026學術會議分會場（Session）組織者与主席：”Near-Zero-Index Photonics: Physics, Devices, and Applications” PIERS 2026，中國江蘇蘇州 分會場信息 | 共同組織者：北京大學 李倩...',
           description: "",
-          section: "新聞",},{id: "news-吳嘉野-博士-被任命為香港城市大學-東莞-助理教授",
-          title: '吳嘉野 博士 被任命為香港城市大學（東莞）助理教授',
-          description: "",
           section: "新聞",},{id: "news-擔任piers-2027學術會議分會場-session-組織者與主席-advances-in-near-zero-index-metasurfaces-nanodevices-and-on-chip-integration-piers-2027-韓國大田廣域市-分會場信息-共同組織者-北京大學-李倩-副教授",
           title: '擔任PIERS 2027學術會議分會場（Session）組織者與主席：”Advances in Near-zero-index Metasurfaces, Nanodevices, and On-chip Integration” PIERS 2027，韓國大田廣域市 分會場信息 |...',
           description: "",
-          section: "新聞",},{id: "news-擔任eiedp-2027學術會議分會場-session-共同主席-electronic-information-engineering-optoelectronics-and-photonics-data-processing-and-computing-eiedp-2027-中國福建泉州-第六屆電子信息工程與數據處理國際會議-eiedp-2027-由香港理工大學主辦",
-          title: '擔任EIEDP 2027學術會議分會場（Session）共同主席：”Electronic Information Engineering, Optoelectronics and Photonics, Data Processing and Computing” EIEDP 2027，中國福建泉州...',
+          section: "新聞",},{id: "news-擔任eiedp-2027學術會議技術議程委員會-tpc-成員-electronic-information-engineering-optoelectronics-and-photonics-data-processing-and-computing-eiedp-2027-中國福建泉州-第六屆電子信息工程與數據處理國際會議-eiedp-2027-由香港理工大學主辦",
+          title: '擔任EIEDP 2027學術會議技術議程委員會（TPC）成員：”Electronic Information Engineering, Optoelectronics and Photonics, Data Processing and Computing” EIEDP 2027，中國福建泉州...',
           description: "",
           section: "新聞",},{id: "projects-算法驅動的光子學設計",
           title: '算法驅動的光子學設計',
@@ -591,14 +599,14 @@ ninja.data = [{
         title: 'Work',
         section: '社交',
         handler: () => {
-          window.open("https://rims.cityu-dg.edu.cn/en/persons/jiaye-wu/", "_blank");
+          window.open("https://sigs.tsinghua.edu.cn/jiayewu", "_blank");
         },
       },{
         id: 'social-email',
         title: '發郵件',
         section: '社交',
         handler: () => {
-          window.open("mailto:%6A%69%61%79%65.%77%75@%63%69%74%79%75-%64%67.%65%64%75.%63%6E", "_blank");
+          window.open("mailto:%6A%69%61%79%65_%77%75@%6F%75%74%6C%6F%6F%6B.%63%6F%6D", "_blank");
         },
       },{
         id: 'social-orcid',

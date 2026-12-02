@@ -123,6 +123,17 @@ ninja.data = [{
             window.location.href = "/blog/2026/invited-THU/";
           
         },
+      },{id: "post-invited-seminar-epsilon-near-zero-photonics-crossroad-of-multidisciplinary-research",
+        
+          title: '[Invited Seminar] Epsilon-Near-Zero Photonics: Crossroad of Multidisciplinary Research <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
+        
+        description: "an invited seminar at the Institute of Data and Information, SIGS, Tsinghua University",
+        section: "Posts",
+        handler: () => {
+          
+            window.open("https://mp.weixin.qq.com/s/KdygsinY4tyHCDKRpBTreQ", "_blank");
+          
+        },
       },{id: "post-academic-tool-l-39-acaradar-project",
         
           title: "[Academic Tool] L&#39;AcaRadar Project",
@@ -542,14 +553,11 @@ ninja.data = [{
           section: "News",},{id: "news-serve-as-conference-session-organizer-amp-amp-chair-for-near-zero-index-photonics-physics-devices-and-applications-in-piers-2026-piers-2026-suzhou-china-session-details-co-organizer-prof-qian-li-peking-university",
           title: 'Serve as conference Session Organizer &amp;amp;amp; Chair for “Near-Zero-Index Photonics: Physics, Devices, and...',
           description: "",
-          section: "News",},{id: "news-dr-jiaye-wu-is-appointed-assistant-professor-at-city-university-of-hong-kong-dongguan",
-          title: 'Dr. Jiaye Wu is appointed Assistant Professor at City University of Hong Kong...',
-          description: "",
           section: "News",},{id: "news-serve-as-conference-session-organizer-amp-amp-chair-for-advances-in-near-zero-index-metasurfaces-nanodevices-and-on-chip-integration-in-piers-2027-piers-2027-daejeon-south-korea-session-details-co-organizer-prof-qian-li-peking-university",
           title: 'Serve as conference Session Organizer &amp;amp;amp; Chair for “Advances in Near-zero-index Metasurfaces, Nanodevices,...',
           description: "",
-          section: "News",},{id: "news-serve-as-conference-session-co-chair-of-topic-electronic-information-engineering-optoelectronics-and-photonics-data-processing-and-computing-in-eiedp-2027-eiedp-2027-quanzhou-fujian-china-the-6th-international-conference-on-electronic-information-engineering-and-data-processing-eiedp-2027-is-organized-by-the-hong-kong-polytechnic-university",
-          title: 'Serve as conference Session Co-chair of topic “Electronic Information Engineering, Optoelectronics and Photonics,...',
+          section: "News",},{id: "news-serve-as-conference-technical-program-committee-tpc-member-of-topics-electronic-information-engineering-optoelectronics-and-photonics-in-eiedp-2027-eiedp-2027-quanzhou-fujian-china-the-6th-international-conference-on-electronic-information-engineering-and-data-processing-eiedp-2027-is-organized-by-the-hong-kong-polytechnic-university",
+          title: 'Serve as conference Technical Program Committee (TPC) Member of topics “Electronic Information Engineering,...',
           description: "",
           section: "News",},{id: "projects-ai-for-photonics-design",
           title: 'AI for photonics design',
@@ -591,14 +599,14 @@ ninja.data = [{
         title: 'Work',
         section: 'Socials',
         handler: () => {
-          window.open("https://rims.cityu-dg.edu.cn/en/persons/jiaye-wu/", "_blank");
+          window.open("https://sigs.tsinghua.edu.cn/jiayewu", "_blank");
         },
       },{
         id: 'social-email',
         title: 'Send an email',
         section: 'Socials',
         handler: () => {
-          window.open("mailto:%6A%69%61%79%65.%77%75@%63%69%74%79%75-%64%67.%65%64%75.%63%6E", "_blank");
+          window.open("mailto:%6A%69%61%79%65_%77%75@%6F%75%74%6C%6F%6F%6B.%63%6F%6D", "_blank");
         },
       },{
         id: 'social-orcid',
