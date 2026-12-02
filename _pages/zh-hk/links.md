@@ -8,18 +8,15 @@ nav: false
 nav_order: 98
 ---
 
-## <img src="/assets/img/university_logos/CityUHK-Small.png" style="height: 1.1em; "> 本校/校園
+## <img src="/assets/img/university_logos/THU-Alt.png" class="logo-light" style="height: 1.1em;"><img src="/assets/img/university_logos/THU-Alt-white.png" class="logo-dark" style="height: 1.1em;"> 本校/校園
 
 ---
 
-[香港城市大學（本部）](https://www.cityu.edu.hk/zh-hk)
+[清華大學](https://www.tsinghua.edu.cn/)
 
-[香港城市大學（東莞）](https://www.cityu-dg.edu.cn/zh/home.html)
-- [校歷](https://www.cityu-dg.edu.cn/zh/academic-calendar.html)
-- [研究生招生](https://pga.cityu-dg.edu.cn/)
-- [教務處](https://arro.cityu-dg.edu.cn/)
-- [CityUHK-DG Scholars](https://rims.cityu-dg.edu.cn/cn/)
+[深圳國際研究生院（SIGS）](https://sigs.tsinghua.edu.cn/)
 
+[數據與信息研究院（iDI）](https://www.sigs.tsinghua.edu.cn/7696/list.htm)
 
 ## <i class="fa-solid fa-flask"></i> 友情鏈接
 
@@ -29,4 +26,4 @@ nav_order: 98
 
 <img src="/assets/img/university_logos/PKU.png" style="height: 1.1em; "> [信息工程學院 超快光學實驗室](https://web.pkusz.edu.cn/lnfo)
 
-<img src="/assets/img/university_logos/THU-Alt.png" style="height: 1.1em; "> [數據與信息研究院（iDI） HYFu Group](https://hyfu.team/)
+<img src="/assets/img/university_logos/THU-Alt.png" class="logo-light" style="height: 1.1em;"><img src="/assets/img/university_logos/THU-Alt-white.png" class="logo-dark" style="height: 1.1em;"> [數據與信息研究院（iDI） HYFu Group](https://hyfu.team/)

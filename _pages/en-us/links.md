@@ -8,17 +8,15 @@ nav: false
 nav_order: 98
 ---
 
-## <img src="/assets/img/university_logos/CityUHK-Small.png" style="height: 1.1em; ">  university/campus
+## <img src="/assets/img/university_logos/THU-Alt.png" class="logo-light" style="height: 1.1em;"><img src="/assets/img/university_logos/THU-Alt-white.png" class="logo-dark" style="height: 1.1em;">  university/campus
 
 ---
 
-[City University of Hong Kong (Main Campus)](https://www.cityu.edu.hk/en)
+[Tsinghua University](https://www.tsinghua.edu.cn/en/)
 
-[City University of Hong Kong (Dongguan Campus)](https://www.cityu-dg.edu.cn/en/home.html)
-- [Academic Calendar](https://www.cityu-dg.edu.cn/en/academic-calendar.html)
-- [Postgraduate Admission](https://pga.cityu-dg.edu.cn/en/)
-- [Academic Regulations and Records Office](https://arro.cityu-dg.edu.cn/)
-- [CityUHK-DG Scholars](https://rims.cityu-dg.edu.cn/en/)
+[Shenzhen International Graduate School (SIGS)](https://sigs.tsinghua.edu.cn/en/)
+
+[Institute of Data and Information (iDI)](https://www.sigs.tsinghua.edu.cn/en/7544/list.htm)
 
 ## <i class="fa-solid fa-flask"></i> partner links
 
@@ -28,4 +26,4 @@ nav_order: 98
 
 <img src="/assets/img/university_logos/PKU.png" style="height: 1.1em; "> [Laboratory of Ultrafast Optics, School of Electronic and Computer Engineering](https://web.pkusz.edu.cn/lnfo)
 
-<img src="/assets/img/university_logos/THU-Alt.png" style="height: 1.1em; "> [HYFu Group, Institute of Data and Information (iDI)](https://hyfu.team/)
+<img src="/assets/img/university_logos/THU-Alt.png" class="logo-light" style="height: 1.1em;"><img src="/assets/img/university_logos/THU-Alt-white.png" class="logo-dark" style="height: 1.1em;"> [HYFu Group, Institute of Data and Information (iDI)](https://hyfu.team/)
