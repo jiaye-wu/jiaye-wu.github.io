@@ -339,6 +339,7 @@ toc:
 {: #card-nav-18 .d-none data-toc-skip="" }
 
 {% capture IPSL %}
+**Secretary & Treasurer**, IEEE Guangzhou Section Shenzhen Subsection<br>
 **Chapter Member**, IEEE Photonics Society Tsinghua University SIGS Branch Chapter<br>
 **Advisor (Founding)**, IEEE Photonics Society CityUHK DG Campus Student Branch Chapter<br>
 **President (Founding)**, IEEE Photonics Society Peking University PKUSZ Student Branch Chapter<br>
@@ -346,6 +347,7 @@ toc:
 {% endcapture %}
 
 {% capture IPSR %}
+2026-Present<br>
 2027-Present<br>
 2026-2027<br>
 2019-2021<br>

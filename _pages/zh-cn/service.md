@@ -339,6 +339,7 @@ toc:
 {: #card-nav-18 .d-none data-toc-skip="" }
 
 {% capture IPSL %}
+**秘书长**，IEEE广州分会深圳分部<br>
 **分会成员**，IEEE光子学会清华大学深圳国际研究生院分会<br>
 **导师（创始）**，IEEE光子学会香港城市大学东莞校区学生分会<br>
 **主席（创始）**，IEEE光子学会北京大学深圳研究生院学生分会<br>
@@ -346,6 +347,7 @@ toc:
 {% endcapture %}
 
 {% capture IPSR %}
+2026-至今<br>
 2027-至今<br>
 2026-2027<br>
 2019-2021<br>
