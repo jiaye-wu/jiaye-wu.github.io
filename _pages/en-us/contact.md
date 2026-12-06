@@ -27,7 +27,7 @@ To be updated.
 {% include info_card_map.liquid 
    name="Contact information" 
    role=" " 
-   badge="Tsinghua SIGS iDI ALIGN" 
+   badge="THU SIGS iDI ALIGN" 
    image="/assets/img/maps/Tsinghua-SIGS-map1.png"
    map_url="https://maps.app.goo.gl/rrFL3TahF7R8Tf8v8"
    description=contact_left
