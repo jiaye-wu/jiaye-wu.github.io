@@ -30,6 +30,17 @@
   --global-newsletter-bg-color: #{$white-color};
   --global-newsletter-text-color: #{$black-color};
 
+  // Lightweight glass surfaces. Only small, fixed/transient elements use the
+  // real blur; high-count elements (cards, badges) use colour + edges + shadow.
+  --glass-bg: rgba(255, 255, 255, 0.58);
+  --glass-bg-strong: rgba(255, 255, 255, 0.76);
+  --glass-border: rgba(255, 255, 255, 0.85);
+  --glass-border-soft: #{rgba($tsinghua-purple, 0.12)};
+  --glass-highlight: linear-gradient(135deg, rgba(255, 255, 255, 0.55) 0%, rgba(255, 255, 255, 0) 45%);
+  --glass-shadow: 0 1px 2px rgba(52, 24, 68, 0.04), 0 10px 28px rgba(52, 24, 68, 0.06);
+  --glass-tint: rgba(52, 24, 68, 0.1);
+  --glass-blur: blur(10px) saturate(1.3);
+
   --global-tip-block: #42b983;
   --global-tip-block-bg: #e2f5ec;
   --global-tip-block-text: #215d42;
@@ -100,6 +111,15 @@ html[data-theme="dark"] {
   --global-back-to-top-text-color: #{$black-color};
   --global-newsletter-bg-color: #{$grey-color-light};
   --global-newsletter-text-color: #{$grey-color-dark};
+
+  --glass-bg: #{rgba($grey-900, 0.6)};
+  --glass-bg-strong: #{rgba($grey-900, 0.78)};
+  --glass-border: rgba(255, 255, 255, 0.16);
+  --glass-border-soft: #{rgba($tsinghua-bright-lilac, 0.18)};
+  --glass-highlight: linear-gradient(135deg, rgba(255, 255, 255, 0.11) 0%, rgba(255, 255, 255, 0) 46%);
+  --glass-shadow: 0 1px 2px rgba(0, 0, 0, 0.28), 0 12px 30px rgba(0, 0, 0, 0.3);
+  --glass-tint: rgba(0, 0, 0, 0.35);
+  --glass-blur: blur(12px) saturate(1.25);
 
   --global-tip-block: #42b983;
   --global-tip-block-bg: #215d42;

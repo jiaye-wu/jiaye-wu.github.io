@@ -1,0 +1,139 @@
+/*******************************************************************************
+ * Glass surfaces
+ *
+ * Performance budget:
+ *   - real backdrop blur is limited to small, fixed or transient surfaces
+ *     (navbar, dropdowns, back-to-top, command palette)
+ *   - cards / badges use only paint: translucent colour, hairline edge,
+ *     a static highlight and a soft shadow. No blur, no JS, no animation.
+ *   - the ambient wash behind them is painted once; no background-attachment:
+ *     fixed and no keyframes, so scrolling stays cheap on mobile.
+ ******************************************************************************/
+
+// A barely visible colour wash gives the translucent surfaces something to
+// reveal. It is part of the body background, so it costs no extra layer.
+body {
+  background-image:
+    radial-gradient(closest-side, rgba(102, 9, 117, 0.07), transparent),
+    radial-gradient(closest-side, rgba(38, 152, 186, 0.06), transparent),
+    radial-gradient(closest-side, rgba(200, 50, 114, 0.045), transparent);
+  background-repeat: no-repeat;
+  background-size: 920px 620px, 780px 560px, 900px 620px;
+  background-position: -220px -280px, right -260px, center bottom;
+}
+
+html[data-theme="dark"] body {
+  background-image:
+    radial-gradient(closest-side, rgba(199, 146, 234, 0.1), transparent),
+    radial-gradient(closest-side, rgba(38, 152, 186, 0.08), transparent),
+    radial-gradient(closest-side, rgba(200, 50, 114, 0.06), transparent);
+}
+
+// Fixed top bar: this is where the blur is actually noticeable while scrolling.
+// Replacing the old `opacity: 0.95` keeps the text and icons fully opaque.
+.navbar {
+  background-color: var(--glass-bg-strong);
+  border-bottom: 1px solid var(--glass-border-soft);
+  box-shadow: 0 4px 18px var(--glass-tint);
+  opacity: 1;
+}
+
+.navbar .dropdown-menu,
+.btn-group.dropdown .dropdown-menu {
+  background-color: var(--glass-bg-strong);
+  background-image: var(--glass-highlight);
+  background-repeat: no-repeat;
+  border: 1px solid var(--glass-border-soft);
+  border-radius: 0.5rem;
+  box-shadow: var(--glass-shadow);
+}
+
+.dropdown-item:hover {
+  background-color: var(--glass-bg);
+}
+
+#back-to-top {
+  border: 1px solid var(--glass-border);
+  box-shadow: 0 2px 10px var(--glass-tint);
+}
+
+// Command palette: the library already exposes these two custom properties.
+ninja-keys {
+  --ninja-modal-background: var(--glass-bg-strong);
+  --ninja-backdrop-filter: var(--glass-blur);
+}
+
+// Cards: faux glass only. The service page has 34 cards per language, so a
+// blur here would create dozens of compositing layers for very little gain.
+.card {
+  background-color: var(--glass-bg);
+  background-image: var(--glass-highlight);
+  background-repeat: no-repeat;
+  border: 1px solid var(--glass-border-soft);
+  border-radius: 0.65rem;
+  box-shadow: var(--glass-shadow);
+
+  .list-group-item {
+    background-color: transparent;
+  }
+
+  .badge {
+    // MDB ships `.badge { color: #fff !important }`, which would leave white
+    // text on the pale glass background. Keep the original tinted badge and
+    // follow the CV badge convention for readable text in both themes.
+    background-color: var(--global-theme-color);
+    border-radius: 0.4rem;
+    box-shadow: 0 1px 2px var(--glass-tint);
+    color: var(--global-card-bg-color) !important;
+  }
+}
+
+// The CV section has its own higher-specificity card background.
+.cv .card {
+  background-color: var(--glass-bg);
+  border-color: var(--glass-border-soft);
+}
+
+@supports ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .navbar,
+  .navbar .dropdown-menu,
+  .btn-group.dropdown .dropdown-menu,
+  #back-to-top {
+    -webkit-backdrop-filter: var(--glass-blur);
+    backdrop-filter: var(--glass-blur);
+  }
+}
+
+// Small screens: keep the translucency, drop the blur.
+@media (max-width: 767.98px) {
+  .navbar,
+  .navbar .dropdown-menu,
+  .btn-group.dropdown .dropdown-menu,
+  #back-to-top {
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+
+  ninja-keys {
+    --ninja-backdrop-filter: none;
+  }
+
+  .navbar {
+    background-color: var(--glass-bg-strong);
+  }
+}
+
+// Respect users who ask the OS to reduce transparency.
+@media (prefers-reduced-transparency: reduce) {
+  html body {
+    background-image: none;
+  }
+
+  .navbar,
+  .navbar .dropdown-menu,
+  .btn-group.dropdown .dropdown-menu,
+  .card {
+    background-color: var(--global-bg-color);
+    background-image: none;
+  }
+}

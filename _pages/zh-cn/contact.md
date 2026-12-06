@@ -28,7 +28,7 @@ nav_order: 7
 {% include info_card_map.liquid 
    name="联络信息" 
    role=" " 
-   badge="Tsinghua SIGS iDI ALIGN" 
+   badge="THU SIGS iDI ALIGN" 
    image="/assets/img/maps/Tsinghua-SIGS-map1.png"
    map_url="https://j.map.baidu.com/38/tUTM"
    description=contact_left
