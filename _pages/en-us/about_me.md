@@ -20,7 +20,7 @@ Jiaye is currently an Assistant Professor at the Institute of Data and Informati
 **Education:**
 
 - 2021-2025: **Ph.D.**, _Photonics_, <img src="/assets/img/university_logos/EPFL.png" style="height: 0.8em; "> [École Polytechnique Fédérale de Lausanne](https://www.epfl.ch/). 
-Supervisor: Assoc. Prof. Camille-Sophie Brès
+Supervisor: Prof. Camille-Sophie Brès
 
 - 2018-2021: **M.Sc.**, _Microelectronics and Solid-State Electronics_ (Integrated Photonic Devices), <img src="/assets/img/university_logos/PKU.png" style="height: 1.1em; "> [Peking University](https://www.pku.edu.cn/). 
 Supervisor: Assoc. Prof. Qian Li
