@@ -45,7 +45,7 @@ toc:
    name="Photonic Systems & Technology" 
    subtitle="Teaching Assistant (Spring 2022 & Spring 2024)" 
    badge="EE-440" 
-   description1="4 ECTS Master's level. Course taught by Assoc. Prof. Camille-Sophie Brès"
+   description1="4 ECTS Master's level. Course taught by Prof. Camille-Sophie Brès"
    description2=EE440_coursebook
 %}
 

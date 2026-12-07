@@ -19,7 +19,7 @@
 
 **教育经历：**
 
-- 2021年-2025年 <img src="/assets/img/university_logos/EPFL.png" style="height: 0.8em; "> [瑞士洛桑联邦理工大学（EPFL）](https://www.epfl.ch/) 光子学（Photonics）博士（导师：Camille-Sophie Brès副教授）
+- 2021年-2025年 <img src="/assets/img/university_logos/EPFL.png" style="height: 0.8em; "> [瑞士洛桑联邦理工大学（EPFL）](https://www.epfl.ch/) 光子学（Photonics）博士（导师：Camille-Sophie Brès 教授）
 
 - 2018年-2021年 <img src="/assets/img/university_logos/PKU.png" style="height: 1.1em; "> [北京大学](https://www.pku.edu.cn/) 微电子学与固体电子学（集成光器件方向）硕士（导师：李倩 副教授）
 

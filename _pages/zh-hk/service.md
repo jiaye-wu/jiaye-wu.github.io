@@ -45,7 +45,7 @@ toc:
    name="光子學系統與技術" 
    subtitle="教學助理（2022 及 2024 春學期）" 
    badge="EE-440" 
-   description1="4 ECTS 學分碩士課程。任課：Camille-Sophie Brès 副教授"
+   description1="4 ECTS 學分碩士課程。任課：Camille-Sophie Brès 教授"
    description2=EE440_coursebook
 %}
 

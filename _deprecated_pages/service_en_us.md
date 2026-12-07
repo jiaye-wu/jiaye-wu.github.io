@@ -16,7 +16,7 @@ nav_order: 4
 
 ---
 
-[Teaching assistant] [**EE-440 Photonic Systems & Technology**](https://edu.epfl.ch/coursebook/en/photonic-systems-and-technology-EE-440) by Assoc. Prof. Camille-Sophie Brès
+[Teaching assistant] [**EE-440 Photonic Systems & Technology**](https://edu.epfl.ch/coursebook/en/photonic-systems-and-technology-EE-440) by Prof. Camille-Sophie Brès
 
 - 4 ECTS Master's level
 - 2022 spring semester & 2024 spring semester
