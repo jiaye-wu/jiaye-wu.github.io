@@ -12,7 +12,7 @@ nav_order: 7
 
 {% capture contact_left %}
 <i class="fa-regular fa-map"></i> **地址：** <br>
-清华大学 深圳国际研究生院（SIGS）信息楼<br>
+清华大学 深圳国际研究生院（SIGS）信息楼 1906办公室<br>
 深圳西丽大学城  清华园区<br>
 广东省深圳市南山区丽水路2279号<br>
 邮政编码：518055<br>

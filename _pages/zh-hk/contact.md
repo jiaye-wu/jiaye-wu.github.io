@@ -12,7 +12,7 @@ nav_order: 7
 
 {% capture contact_left %}
 <i class="fa-regular fa-map"></i> **地址：** <br>
-清華大學 深圳國際研究生院（SIGS）信息樓<br>
+清華大學 深圳國際研究生院（SIGS）信息樓 1906辦公室<br>
 深圳西麗大學城  清華園區<br>
 廣東省深圳市南山區麗水路2279號<br>
 郵政編碼：518055<br>

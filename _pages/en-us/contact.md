@@ -12,7 +12,7 @@ nav_order: 7
 
 {% capture contact_left %}
 <i class="fa-regular fa-map"></i> **Address:** <br>
-Information Building, Shenzhen International Graduate School (SIGS), Tsinghua University.<br>
+Office 1906, Information Building, Shenzhen International Graduate School (SIGS), Tsinghua University.<br>
 Tsinghua University Campus, Xili University Town,<br> 
 Lishui Rd. 2279, Nanshan District, Shenzhen 518055, Guangdong, China.<br>
 View in [Google Map](https://maps.app.goo.gl/rrFL3TahF7R8Tf8v8), [Amap](https://surl.amap.com/JWqFAy1r51H), or [Baidu Map](https://j.map.baidu.com/38/tUTM)
