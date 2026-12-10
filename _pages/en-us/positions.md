@@ -41,7 +41,7 @@ For admission information list, please refer to [this page (Simplified Chinese)]
 **Preferred conditions**
 
 - have independent research capabilities and a certain level of academic judgment/grasp.
-- demonstrate excellent English proficiency in listening, speaking, reading, and writing, meeting at least one of the following criteria: CET-6 score of **550** or above, IELTS score of **7.0** or above, TOEFL score of **90** or above.
+- demonstrate excellent English proficiency in listening, speaking, reading, and writing, meeting at least one of the following criteria: CET-6 score of **550** or above, IELTS band of **7.0** or above, TOEFL score of **90** (old) / band **4.5** (new) or above.
 - have the ability to conduct relatively independent research and possess a strong interest in scientific research.
 
 ---
@@ -50,6 +50,10 @@ For admission information list, please refer to [this page (Simplified Chinese)]
 
 - See [Shuimu Tsinghua Scholar official website](https://postdoctor.tsinghua.edu.cn/thu/index.htm)
 
+**Shenzhen Post-Doc Welfares Policies (for reference)**
+
+- [Human Resources and Social Security Bureau of Shenzhen Municipality (Webpage in Chinese)](https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_11716365.html)
+- [Shenzhen Government (Webpage in Chinese)](https://hrss.sz.gov.cn/xxgk/zcfgjjd/zcfg/rcfw/content/post_9674544.html)
 {% endcapture %}
 
 {% include info_card_position.liquid 
@@ -78,7 +82,7 @@ For admission information list, please refer to [this page (Simplified Chinese)]
 
 - (for direct-entry Ph.D. students) have **undergraduate research experience**, particularly those who have published or submitted at least **1** SCI paper.
 - have independent research capabilities and a certain level of academic judgment/grasp.
-- demonstrate excellent English proficiency in listening, speaking, reading, and writing, meeting at least one of the following criteria: CET-6 score of **550** or above, IELTS score of **7.0** or above, TOEFL score of **90** or above.
+- demonstrate excellent English proficiency in listening, speaking, reading, and writing, meeting at least one of the following criteria: CET-6 score of **550** or above, IELTS band of **7.0** or above, TOEFL score of **90** (old) / band **4.5** (new) or above.
 - have the ability to conduct relatively independent research and possess a strong interest in scientific research.
 {% endcapture %}
 
@@ -106,7 +110,7 @@ For admission information list, please refer to [this page (Simplified Chinese)]
 **Preferred conditions**
 
 - have **undergraduate research experience**, particularly those who have published or submitted at least **1** SCI paper.
-- demonstrate excellent English proficiency in listening, speaking, reading, and writing, meeting at least one of the following criteria: CET-6 score of **550** or above, IELTS score of **7.0** or above, TOEFL score of **90** or above.
+- demonstrate excellent English proficiency in listening, speaking, reading, and writing, meeting at least one of the following criteria: CET-6 score of **550** or above, IELTS band of **7.0** or above, TOEFL score of **90** (old) / band **4.5** (new) or above.
 - have the ability to conduct relatively independent research and possess a strong interest in scientific research.
 {% endcapture %}
 
