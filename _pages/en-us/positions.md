@@ -50,6 +50,8 @@ For admission information list, please refer to [this page (Simplified Chinese)]
 
 - See [Shuimu Tsinghua Scholar official website](https://postdoctor.tsinghua.edu.cn/thu/index.htm)
 
+---
+
 **Shenzhen Post-Doc Welfares Policies (for reference)**
 
 - [Human Resources and Social Security Bureau of Shenzhen Municipality (Webpage in Chinese)](https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_11716365.html)
