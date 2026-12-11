@@ -90,7 +90,18 @@ ninja.data = [{
               handler: () => {
                 window.location.href = "/repositories/";
               },
-            },{id: "post-conference-piers-session-organization-amp-invited-talk-ultrafast-thermo-optic-nonlinearity-in-time-varying-epsilon-near-zero-interfaces",
+            },{id: "post-news-tsinghua-sigs-photonics-chapters-visit-to-cityuhk-dg-photonics-chapters",
+        
+          title: "[News] Tsinghua SIGS Photonics Chapters visit to CityUHK (DG) Photonics Chapters",
+        
+        description: "exchange between student chapters",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/news-THU-SIGS-Chapters-visit/";
+          
+        },
+      },{id: "post-conference-piers-session-organization-amp-invited-talk-ultrafast-thermo-optic-nonlinearity-in-time-varying-epsilon-near-zero-interfaces",
         
           title: "[Conference] PIERS: Session organization &amp; invited talk Ultrafast Thermo-optic Nonlinearity in Time-varying Epsilon-Near-Zero...",
         

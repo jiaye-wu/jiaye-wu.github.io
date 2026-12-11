@@ -90,7 +90,18 @@ ninja.data = [{
               handler: () => {
                 window.location.href = "/zh-cn/repositories/";
               },
-            },{id: "post-学术会议报告-piers-分会场组织与邀请报告ultrafast-thermo-optic-nonlinearity-in-time-varying-epsilon-near-zero-interfaces",
+            },{id: "post-新闻稿-清华大学深圳国际研究生院光子学学生分会访问香港城市大学-东莞-光子学学生分会",
+        
+          title: "[新闻稿] 清华大学深圳国际研究生院光子学学生分会访问香港城市大学（东莞）光子学学生分会",
+        
+        description: "学生分会访问交流",
+        section: "博文",
+        handler: () => {
+          
+            window.location.href = "/zh-cn/blog/2026/news-THU-SIGS-Chapters-visit/";
+          
+        },
+      },{id: "post-学术会议报告-piers-分会场组织与邀请报告ultrafast-thermo-optic-nonlinearity-in-time-varying-epsilon-near-zero-interfaces",
         
           title: "[学术会议报告] PIERS: 分会场组织与邀请报告Ultrafast Thermo-optic Nonlinearity in Time-varying Epsilon-Near-Zero Interfaces",
         
@@ -123,11 +134,11 @@ ninja.data = [{
             window.location.href = "/zh-cn/blog/2026/invited-THU/";
           
         },
-      },{id: "post-invited-seminar-epsilon-near-zero-photonics-crossroad-of-multidisciplinary-research",
+      },{id: "post-受邀研讨会-epsilon-near-zero-photonics-crossroad-of-multidisciplinary-research",
         
-          title: '[Invited Seminar] Epsilon-Near-Zero Photonics: Crossroad of Multidisciplinary Research <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
+          title: '[受邀研讨会] Epsilon-Near-Zero Photonics: Crossroad of Multidisciplinary Research <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
         
-        description: "an invited seminar at the Institute of Data and Information, SIGS, Tsinghua University",
+        description: "受邀于清华大学深圳国际研究生院数据与信息研究院作研讨会学术报告",
         section: "博文",
         handler: () => {
           
