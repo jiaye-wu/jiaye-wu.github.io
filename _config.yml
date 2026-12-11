@@ -164,6 +164,11 @@ collections:
 # Jekyll settings
 # -----------------------------------------------------------------------------
 
+# Interpret naive `date:` values (e.g. 2026-12-11 10:00:00) as Beijing time,
+# and publish every post in _posts on the next build instead of hiding future dates.
+timezone: Asia/Shanghai
+future: true
+
 # Markdown and syntax highlight
 markdown: kramdown
 highlighter: rouge

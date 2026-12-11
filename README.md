@@ -32,7 +32,6 @@ Welcome to the repository of my [personal/research group website](https://align.
 [![GitHub license](https://img.shields.io/github/license/jiaye-wu/jiaye-wu.github.io?color=blue)](https://github.com/jiaye-wu/jiaye-wu.github.io/blob/main/LICENSE)
 
 [![Google Scholar Citations Updates](https://github.com/jiaye-wu/jiaye-wu.github.io/actions/workflows/update-citations.yml/badge.svg)](https://github.com/jiaye-wu/jiaye-wu.github.io/actions/workflows/update-citations.yml)
-[![Publish posts scheduled for today](https://github.com/jiaye-wu/jiaye-wu.github.io/actions/workflows/schedule-posts.yml/badge.svg)](https://github.com/jiaye-wu/jiaye-wu.github.io/actions/workflows/schedule-posts.yml)
 [![Check for broken links on site](https://github.com/jiaye-wu/jiaye-wu.github.io/actions/workflows/broken-links-site.yml/badge.svg)](https://github.com/jiaye-wu/jiaye-wu.github.io/actions/workflows/broken-links-site.yml) 
 [![Deploy site](https://github.com/jiaye-wu/jiaye-wu.github.io/actions/workflows/deploy.yml/badge.svg)](https://github.com/jiaye-wu/jiaye-wu.github.io/actions/workflows/deploy.yml) 
 
