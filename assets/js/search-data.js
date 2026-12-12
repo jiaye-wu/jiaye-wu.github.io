@@ -90,7 +90,18 @@ ninja.data = [{
               handler: () => {
                 window.location.href = "/repositories/";
               },
-            },{id: "post-news-tsinghua-sigs-photonics-chapters-visit-to-cityuhk-dg-photonics-chapters",
+            },{id: "post-news-celebrating-the-establishment-of-ieee-shenzhen-subsection",
+        
+          title: "[News] Celebrating the establishment of IEEE Shenzhen Subsection",
+        
+        description: "First IEEE subsection in China",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/news-IEEE-SZ-Establishment/";
+          
+        },
+      },{id: "post-news-tsinghua-sigs-photonics-chapters-visit-to-cityuhk-dg-photonics-chapters",
         
           title: "[News] Tsinghua SIGS Photonics Chapters visit to CityUHK (DG) Photonics Chapters",
         

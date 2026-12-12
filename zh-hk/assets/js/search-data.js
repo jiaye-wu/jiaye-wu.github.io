@@ -90,7 +90,18 @@ ninja.data = [{
               handler: () => {
                 window.location.href = "/zh-hk/repositories/";
               },
-            },{id: "post-新聞稿-清華大學深圳國際研究生院光子學學生分會訪問香港城市大學-東莞-光子學學生分會",
+            },{id: "post-新聞稿-熱烈慶祝ieee深圳分部成立",
+        
+          title: "[新聞稿] 熱烈慶祝IEEE深圳分部成立",
+        
+        description: "中國區首個IEEE分部",
+        section: "博文",
+        handler: () => {
+          
+            window.location.href = "/zh-hk/blog/2026/news-IEEE-SZ-Establishment/";
+          
+        },
+      },{id: "post-新聞稿-清華大學深圳國際研究生院光子學學生分會訪問香港城市大學-東莞-光子學學生分會",
         
           title: "[新聞稿] 清華大學深圳國際研究生院光子學學生分會訪問香港城市大學（東莞）光子學學生分會",
         
