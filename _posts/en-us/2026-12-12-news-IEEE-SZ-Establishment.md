@@ -14,7 +14,7 @@ images:
   slider: true
 ---
 
-On **December 12, 2026**, the establishment ceremony of **IEEE Guangzhou Section Shenzhen Subsection** is held in Shenzhen Campus, Sun Yat-sen University.
+On **December 12, 2026**, the inaugural event of **IEEE Guangzhou Section Shenzhen Subsection** is held in Shenzhen Campus, Sun Yat-sen University.
 
 **Leadership:**
 
