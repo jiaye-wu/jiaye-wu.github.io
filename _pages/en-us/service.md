@@ -316,10 +316,12 @@ toc:
 
 {% capture SPIEL %}
 **Chapter Member**, SPIE Tsinghua University SIGS Chapter<br>
+**Advisor (Founding)**, SPIE CityUHK DG Campus Student Chapter<br>
 {% endcapture %}
 
 {% capture SPIER %}
 2027-Present<br>
+2026-2026<br>
 {% endcapture %}
 
 {% include info_card_service.liquid 
@@ -399,7 +401,7 @@ toc:
 {% endcapture %}
 
 {% capture CityUHKDGR %}
-2026-Present<br>
+2026-2026<br>
 {% endcapture %}
 
 {% include info_card_service.liquid 

@@ -278,7 +278,7 @@ toc:
 
 {% capture OPTICAL %}
 **分會成員**，OPTICA清華大學深圳國際研究生院分會<br>
-**導師（創始）**，OPTICA香港城市大學東莞校區學生分會<br>
+**創會導師**，OPTICA香港城市大學東莞校區學生分會<br>
 **主席**，OPTICA北京大學深圳研究生院學生分會<br>
 **副主席**，OPTICA北京大學深圳研究生院學生分會<br>
 **秘書長**，OPTICA北京大學深圳研究生院學生分會<br>
@@ -311,19 +311,21 @@ toc:
 <h3 style="color: #000000;" id="spie"><a href="https://spie.org/membership"><img src="/assets/img/society_logos/SPIE.png" style="height: 1.8em; "></a></h3>
 
 <!--SPIE-->
-#### 國際光學工程學會
+#### 國際光電工程學會
 {: #card-nav-17 .d-none data-toc-skip="" }
 
 {% capture SPIEL %}
 **分會成員**, SPIE清華大學深圳國際研究生院分會<br>
+**創會導師**，SPIE香港城市大學東莞校區學生分會<br>
 {% endcapture %}
 
 {% capture SPIER %}
 2027-至今<br>
+2026-2026<br>
 {% endcapture %}
 
 {% include info_card_service.liquid 
-   name="國際光學工程學會" 
+   name="國際光電工程學會" 
    subtitle="青年學者會員" 
    badge="SPIE" 
    description1=SPIEL
@@ -341,8 +343,8 @@ toc:
 {% capture IPSL %}
 **秘書長**，IEEE廣州分會深圳分部<br>
 **分會成員**，IEEE光子學會清華大學深圳國際研究生院分會<br>
-**導師（創始）**，IEEE光子學會香港城市大學東莞校區學生分會<br>
-**主席（創始）**，IEEE光子學會北京大學深圳研究生院學生分會<br>
+**創會導師**，IEEE光子學會香港城市大學東莞校區學生分會<br>
+**創會主席**，IEEE光子學會北京大學深圳研究生院學生分會<br>
 **分會成員**，IEEE光子學會北京大學深圳研究生院學生分會<br>
 {% endcapture %}
 
@@ -399,7 +401,7 @@ toc:
 {% endcapture %}
 
 {% capture CityUHKDGR %}
-2026-至今<br>
+2026-2026<br>
 {% endcapture %}
 
 {% include info_card_service.liquid 

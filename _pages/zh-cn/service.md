@@ -278,7 +278,7 @@ toc:
 
 {% capture OPTICAL %}
 **分会成员**，OPTICA清华大学深圳国际研究生院分会<br>
-**导师（创始）**，OPTICA香港城市大学东莞校区学生分会<br>
+**创会导师**，OPTICA香港城市大学东莞校区学生分会<br>
 **主席**，OPTICA北京大学深圳研究生院学生分会<br>
 **副主席**，OPTICA北京大学深圳研究生院学生分会<br>
 **秘书长**，OPTICA北京大学深圳研究生院学生分会<br>
@@ -316,10 +316,12 @@ toc:
 
 {% capture SPIEL %}
 **分会成员**, SPIE清华大学深圳国际研究生院分会<br>
+**创会导师**，SPIE香港城市大学东莞校区学生分会<br>
 {% endcapture %}
 
 {% capture SPIER %}
 2027-至今<br>
+2026-2026<br>
 {% endcapture %}
 
 {% include info_card_service.liquid 
@@ -341,8 +343,8 @@ toc:
 {% capture IPSL %}
 **秘书长**，IEEE广州分会深圳分部<br>
 **分会成员**，IEEE光子学会清华大学深圳国际研究生院分会<br>
-**导师（创始）**，IEEE光子学会香港城市大学东莞校区学生分会<br>
-**主席（创始）**，IEEE光子学会北京大学深圳研究生院学生分会<br>
+**创会导师**，IEEE光子学会香港城市大学东莞校区学生分会<br>
+**创会主席**，IEEE光子学会北京大学深圳研究生院学生分会<br>
 **分会成员**，IEEE光子学会北京大学深圳研究生院学生分会<br>
 {% endcapture %}
 
@@ -399,7 +401,7 @@ toc:
 {% endcapture %}
 
 {% capture CityUHKDGR %}
-2026-至今<br>
+2026-2026<br>
 {% endcapture %}
 
 {% include info_card_service.liquid 
