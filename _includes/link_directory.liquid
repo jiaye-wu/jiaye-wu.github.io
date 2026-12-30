@@ -1,0 +1,97 @@
+{%- comment -%}
+  Data-driven related links directory. See _data/links.yml for the field rules.
+  Groups and items are rendered in YAML order; no sorting is applied.
+{%- endcomment -%}
+{%- assign lang = site.active_lang | default: site.default_lang -%}
+{%- assign fallback = site.default_lang | default: "en-us" -%}
+{%- assign links_data = site.data.links -%}
+{%- assign placeholder = links_data.placeholder_label[lang] | default: links_data.placeholder_label[fallback] -%}
+{%- assign empty_label = links_data.empty_label[lang] | default: links_data.empty_label[fallback] -%}
+
+<div class="link-directory">
+  {%- for group in links_data.groups -%}
+    {%- assign gtitle = group.title[lang] | default: group.title[fallback] -%}
+    <section class="link-group" id="{{ group.id }}">
+      <div class="link-group-header">
+        {%- if group.logo_dark -%}
+          <span class="link-group-logo">
+            <img src="{{ group.logo | relative_url }}" class="logo-light" alt="" loading="lazy">
+            <img src="{{ group.logo_dark | relative_url }}" class="logo-dark" alt="" loading="lazy">
+          </span>
+        {%- elsif group.logo -%}
+          <span class="link-group-logo">
+            <img src="{{ group.logo | relative_url }}" alt="" loading="lazy">
+          </span>
+        {%- endif -%}
+        <h2 class="link-group-title">{{ gtitle }}</h2>
+      </div>
+
+      {%- if group.items and group.items.size > 0 -%}
+      <div class="link-grid">
+        {%- for item in group.items -%}
+          {%- assign name = item.name[lang] | default: item.name[fallback] -%}
+          {%- assign desc = item.desc[lang] | default: item.desc[fallback] -%}
+          {%- assign url = item.url -%}
+          {%- if lang == 'en-us' and item.url_en -%}{%- assign url = item.url_en -%}{%- endif -%}
+          {%- assign has_url = false -%}
+          {%- if url and url != "" -%}{%- assign has_url = true -%}{%- endif -%}
+          {%- if group.logo_only -%}
+            {%- capture card_body -%}
+              {%- if item.logo_dark -%}
+                <img src="{{ item.logo | relative_url }}" class="logo-light" alt="{{ name }}" loading="lazy">
+                <img src="{{ item.logo_dark | relative_url }}" class="logo-dark" alt="{{ name }}" loading="lazy">
+              {%- elsif item.logo -%}
+                <img src="{{ item.logo | relative_url }}" alt="{{ name }}" loading="lazy">
+              {%- else -%}
+                <span class="link-card-name">{{ name }}</span>
+              {%- endif -%}
+            {%- endcapture -%}
+            {%- if has_url -%}
+              <a class="link-card link-card--logo-only" href="{{ url }}" target="_blank" rel="noopener noreferrer" title="{{ name }}" aria-label="{{ name }}">{{ card_body }}</a>
+            {%- else -%}
+              <div class="link-card link-card--logo-only link-card--placeholder" title="{{ name }}">{{ card_body }}</div>
+            {%- endif -%}
+          {%- else -%}
+          {%- assign mark_class = "link-card-mark" -%}
+          {%- if item.logo or item.logo_dark -%}{%- assign mark_class = "link-card-mark link-card-mark--logo" -%}{%- endif -%}
+
+          {%- capture card_body -%}
+            <span class="{{ mark_class }}">
+              {%- if item.logo_dark -%}
+                <img src="{{ item.logo | relative_url }}" class="logo-light" alt="" loading="lazy">
+                <img src="{{ item.logo_dark | relative_url }}" class="logo-dark" alt="" loading="lazy">
+              {%- elsif item.logo -%}
+                <img src="{{ item.logo | relative_url }}" alt="" loading="lazy">
+              {%- else -%}
+                <i class="fa-solid fa-{{ item.icon | default: 'link' }}" aria-hidden="true"></i>
+              {%- endif -%}
+            </span>
+            <span class="link-card-text">
+              <span class="link-card-name">{{ name }}</span>
+              {%- if desc and desc != "" -%}
+                <span class="link-card-desc">{{ desc }}</span>
+              {%- endif -%}
+            </span>
+            {%- if has_url -%}
+              <span class="link-card-arrow" aria-hidden="true"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+            {%- else -%}
+              <span class="link-card-label">{{ placeholder }}</span>
+            {%- endif -%}
+          {%- endcapture -%}
+
+          {%- if has_url -%}
+            <a class="link-card" href="{{ url }}" target="_blank" rel="noopener noreferrer">{{ card_body }}</a>
+          {%- else -%}
+            <div class="link-card link-card--placeholder">{{ card_body }}</div>
+          {%- endif -%}
+          {%- endif -%}
+        {%- endfor -%}
+      </div>
+      {%- else -%}
+        {%- if empty_label and empty_label != "" -%}
+          <p class="link-group-empty">{{ empty_label }}</p>
+        {%- endif -%}
+      {%- endif -%}
+    </section>
+  {%- endfor -%}
+</div>

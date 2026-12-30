@@ -1,0 +1,390 @@
+# Related links directory (rendered by _includes/link_directory.liquid)
+#
+# Rules to keep maintenance cheap:
+#   - Order is display order: groups and items are rendered exactly as listed, never sorted.
+#   - name / desc: language maps {en-us, zh-cn, zh-hk}; a missing key falls back to en-us.
+#   - url: shared by all three languages. Add url_en only when English has its own page.
+#   - logo: shared by light and dark themes. Add logo_dark only when the mark needs an
+#     inverted version (currently Tsinghua, Tel Aviv University and Beihang University).
+#     If neither is set,
+#     `icon` (Font Awesome name) is used instead.
+#   - Leave url empty ("") for reserved cards: they render without a link, labelled by
+#     placeholder_label below.
+#   - A group with `items: []` renders its heading plus empty_label, so empty sections
+#     can be reserved in place and fill automatically once items are appended.
+#   - A group with `logo_only: true` renders name-free, full-width logo cards (name kept
+#     in alt/title); intended for groups whose logos already include the institution name.
+#   - To add a partner, append an item under `partners` or `industry` with name, url and logo.
+
+placeholder_label:
+  en-us: "Lab use only"
+  zh-cn: "组内专用"
+  zh-hk: "組內專用"
+
+empty_label:
+  en-us: "To be added"
+  zh-cn: "待补充"
+  zh-hk: "待補充"
+
+groups:
+  - id: thu
+    title:
+      en-us: "Tsinghua University"
+      zh-cn: "清华大学"
+      zh-hk: "清華大學"
+    logo: /assets/img/university_logos/THU-Alt.png
+    logo_dark: /assets/img/university_logos/THU-Alt-white.png
+    items:
+      - name:
+          en-us: "Tsinghua University"
+          zh-cn: "学校官网"
+          zh-hk: "學校官網"
+        desc:
+          en-us: "Main website"
+          zh-cn: "学校主页"
+          zh-hk: "學校主頁"
+        url: https://www.tsinghua.edu.cn/
+        url_en: https://www.tsinghua.edu.cn/en/
+        icon: building-columns
+
+      - name:
+          en-us: "Information Portal"
+          zh-cn: "信息门户"
+          zh-hk: "資訊門戶"
+        desc:
+          en-us: "Campus account login"
+          zh-cn: "校内账号登录"
+          zh-hk: "校內帳號登入"
+        url: https://info.tsinghua.edu.cn/
+        icon: sign-in-alt
+
+      - name:
+          en-us: "Online Service System"
+          zh-cn: "在线服务系统"
+          zh-hk: "在線服務系統"
+        desc:
+          en-us: "Campus services"
+          zh-cn: "师生综合服务大厅"
+          zh-hk: "師生綜合服務大廳"
+        url: https://thos.tsinghua.edu.cn/
+        icon: clipboard-list
+
+      - name:
+          en-us: "Webmail"
+          zh-cn: "邮箱"
+          zh-hk: "郵箱"
+        desc:
+          en-us: "Campus email"
+          zh-cn: "师生邮箱"
+          zh-hk: "師生郵箱"
+        url: https://mail.tsinghua.edu.cn/
+        icon: envelope
+
+      - name:
+          en-us: "Library"
+          zh-cn: "图书馆"
+          zh-hk: "圖書館"
+        desc:
+          en-us: "Library & databases"
+          zh-cn: "文献与数据库"
+          zh-hk: "文獻與資料庫"
+        url: https://lib.tsinghua.edu.cn/
+        url_en: https://lib.tsinghua.edu.cn/en/
+        icon: book
+
+      - name:
+          en-us: "Graduate Admissions"
+          zh-cn: "研究生招生网"
+          zh-hk: "研究生招生網"
+        desc:
+          en-us: "Master's & PhD admissions"
+          zh-cn: "硕博招生政策与简章"
+          zh-hk: "碩博招生政策與簡章"
+        url: https://yz.tsinghua.edu.cn/
+        url_en: https://yz.tsinghua.edu.cn/en/
+        icon: graduation-cap
+
+      - name:
+          en-us: "Application Portal"
+          zh-cn: "研究生申请服务系统"
+          zh-hk: "研究生申請服務系統"
+        desc:
+          en-us: "Online application"
+          zh-cn: "研究生网上报名"
+          zh-hk: "研究生網上報名"
+        url: https://yzbm.tsinghua.edu.cn/
+        icon: file-alt
+
+      - name:
+          en-us: "Postdoctoral Programs"
+          zh-cn: "博士后网站"
+          zh-hk: "博士後網站"
+        desc:
+          en-us: "Postdoc policies & openings"
+          zh-cn: "博后政策与招收信息"
+          zh-hk: "博後政策與招收資訊"
+        url: https://postdoctor.tsinghua.edu.cn/
+        icon: user-tie
+
+  - id: sigs
+    title:
+      en-us: "Shenzhen International Graduate School (SIGS)"
+      zh-cn: "深圳国际研究生院（SIGS）"
+      zh-hk: "深圳國際研究生院（SIGS）"
+    logo: /assets/img/university_logos/THU-SIGS.png
+    logo_dark: /assets/img/university_logos/THU-SIGS-white.png
+    items:
+      - name:
+          en-us: "Tsinghua SIGS"
+          zh-cn: "研究生院官网"
+          zh-hk: "研究生院官網"
+        desc:
+          en-us: "Main website"
+          zh-cn: "研究生院主页"
+          zh-hk: "研究生院主頁"
+        url: https://www.sigs.tsinghua.edu.cn/
+        url_en: https://www.sigs.tsinghua.edu.cn/en/
+        icon: building-columns
+
+      - name:
+          en-us: "Unified Portal"
+          zh-cn: "统一门户"
+          zh-hk: "統一門戶"
+        desc:
+          en-us: "Campus portal login"
+          zh-cn: "院内统一登录"
+          zh-hk: "院內統一登入"
+        url: https://portal.sigs.tsinghua.edu.cn/
+        icon: sign-in-alt
+
+      - name:
+          en-us: "University Town Library"
+          zh-cn: "深圳大学城图书馆"
+          zh-hk: "深圳大學城圖書館"
+        desc:
+          en-us: "Databases & collections"
+          zh-cn: "数据库与馆藏"
+          zh-hk: "資料庫與館藏"
+        url: https://www.utszlib.edu.cn/
+        url_en: https://www.utszlib.edu.cn/home.html?locale=en_US
+        icon: book
+
+      - name:
+          en-us: "Service Information"
+          zh-cn: "服务信息"
+          zh-hk: "服務資訊"
+        desc:
+          en-us: "Campus contacts"
+          zh-cn: "各部门联系方式"
+          zh-hk: "各部門聯絡方式"
+        url: https://www.sigs.tsinghua.edu.cn/7676/list.htm
+        url_en: https://www.sigs.tsinghua.edu.cn/en/7455/list.htm
+        icon: location-dot
+
+      - name:
+          en-us: "Master's Programs"
+          zh-cn: "硕士招生"
+          zh-hk: "碩士招生"
+        desc:
+          en-us: "Graduate programs"
+          zh-cn: "硕士项目与申请"
+          zh-hk: "碩士項目與申請"
+        url: https://www.sigs.tsinghua.edu.cn/7757/list.htm
+        url_en: https://www.sigs.tsinghua.edu.cn/en/7404/list.htm
+        icon: user-graduate
+
+      - name:
+          en-us: "Doctoral Programs"
+          zh-cn: "博士招生"
+          zh-hk: "博士招生"
+        desc:
+          en-us: "Research programs"
+          zh-cn: "博士项目与申请"
+          zh-hk: "博士項目與申請"
+        url: https://www.sigs.tsinghua.edu.cn/7758/list.htm
+        url_en: https://www.sigs.tsinghua.edu.cn/en/7432/list.htm
+        icon: award
+
+      - name:
+          en-us: "International Admissions"
+          zh-cn: "国际学生招生"
+          zh-hk: "國際學生招生"
+        desc:
+          en-us: "International students"
+          zh-cn: "国际研究生申请"
+          zh-hk: "國際研究生申請"
+        url: https://www.sigs.tsinghua.edu.cn/7759/list.htm
+        icon: globe
+
+      - name:
+          en-us: "Admissions FAQ"
+          zh-cn: "招生常见问题"
+          zh-hk: "招生常見問題"
+        desc:
+          en-us: "Programs & FAQ"
+          zh-cn: "项目查询与报考问答"
+          zh-hk: "項目查詢與報考問答"
+        url: https://www.sigs.tsinghua.edu.cn/7765/list.htm
+        icon: circle-info
+
+  - id: idi
+    title:
+      en-us: "Institute of Data and Information (iDI)"
+      zh-cn: "数据与信息研究院（iDI）"
+      zh-hk: "數據與信息研究院（iDI）"
+    logo: /assets/img/university_logos/THU-SIGS-iDI.png
+    logo_dark: /assets/img/university_logos/THU-SIGS-iDI-white.png
+    items:
+      - name:
+          en-us: "Institute of Data and Information"
+          zh-cn: "研究院官网"
+          zh-hk: "研究院官網"
+        desc:
+          en-us: "Overview & admissions"
+          zh-cn: "研究院概况与招生"
+          zh-hk: "研究院概況與招生"
+        url: https://www.sigs.tsinghua.edu.cn/7696/list.htm
+        url_en: https://www.sigs.tsinghua.edu.cn/en/7544/list.htm
+        icon: building-columns
+
+  - id: lab
+    title:
+      en-us: "Advanced Laboratory of Integrated and Guided Nanophotonics (ALIGN)"
+      zh-cn: "先进集成波导纳米光子学实验室（ALIGN）"
+      zh-hk: "先進集成波導納米光子學實驗室（ALIGN）"
+    logo: /assets/img/banners/lab_logo.png
+    logo_dark: /assets/img/banners/lab_logo-white.png
+    items:
+      - name:
+          en-us: "NAS Storage"
+          zh-cn: "NAS 存储"
+          zh-hk: "NAS 儲存"
+        desc:
+          en-us: "Lab data storage"
+          zh-cn: "组内数据存储"
+          zh-hk: "組內數據儲存"
+        url: ""
+        icon: hdd
+
+  - id: partners
+    title:
+      en-us: "Partner Universities"
+      zh-cn: "合作院校"
+      zh-hk: "合作院校"
+    logo_only: true
+    items:
+      - name:
+          en-us: "École Polytechnique Fédérale de Lausanne (EPFL)"
+          zh-cn: "洛桑联邦理工大学（EPFL）"
+          zh-hk: "洛桑聯邦理工大學（EPFL）"
+        url: https://www.epfl.ch/
+        url_en: https://www.epfl.ch/en/
+        logo: /assets/img/university_logos/EPFL-long.png
+
+      - name:
+          en-us: "Università degli Studi di Pavia"
+          zh-cn: "帕维亚大学"
+          zh-hk: "帕維亞大學"
+        url: https://www.unipv.it/
+        logo: /assets/img/university_logos/UniPV.png
+
+      - name:
+          en-us: "Tel Aviv University"
+          zh-cn: "特拉维夫大学"
+          zh-hk: "特拉維夫大學"
+        url: https://www.tau.ac.il/
+        logo: /assets/img/university_logos/TAU.png
+        logo_dark: /assets/img/university_logos/TAU-white.png
+
+      - name:
+          en-us: "University of Nebraska–Lincoln"
+          zh-cn: "内布拉斯加大学林肯分校"
+          zh-hk: "內布拉斯加大學林肯分校"
+        url: https://www.unl.edu/
+        logo: /assets/img/university_logos/UNL.png
+
+      - name:
+          en-us: "Universidad de Tarapacá"
+          zh-cn: "塔拉帕卡大学"
+          zh-hk: "塔拉帕卡大學"
+        url: https://www.uta.cl/
+        logo: /assets/img/university_logos/UTarapaca.png
+
+      - name:
+          en-us: "Tsinghua University"
+          zh-cn: "清华大学"
+          zh-hk: "清華大學"
+        url: https://www.tsinghua.edu.cn/
+        url_en: https://www.tsinghua.edu.cn/en/
+        logo: /assets/img/university_logos/THU-Alt.png
+        logo_dark: /assets/img/university_logos/THU-Alt-white.png
+
+      - name:
+          en-us: "Peking University"
+          zh-cn: "北京大学"
+          zh-hk: "北京大學"
+        url: https://www.pku.edu.cn/
+        url_en: https://english.pku.edu.cn/
+        logo: /assets/img/university_logos/PKU.png
+
+      - name:
+          en-us: "City University of Hong Kong"
+          zh-cn: "香港城市大学"
+          zh-hk: "香港城市大學"
+        url: https://www.cityu.edu.hk/
+        logo: /assets/img/university_logos/CityUHK.png
+
+      - name:
+          en-us: "City University of Hong Kong (Dongguan)"
+          zh-cn: "香港城市大学（东莞）"
+          zh-hk: "香港城市大學（東莞）"
+        url: https://www.cityu-dg.edu.cn/
+        url_en: https://www.cityu-dg.edu.cn/en/
+        logo: /assets/img/university_logos/CityUHK-DG.png
+
+      - name:
+          en-us: "Beihang University (BUAA)"
+          zh-cn: "北京航空航天大学"
+          zh-hk: "北京航空航天大學"
+        url: https://www.buaa.edu.cn/
+        url_en: https://ev.buaa.edu.cn/
+        logo: /assets/img/university_logos/BUAA.png
+        logo_dark: /assets/img/university_logos/BUAA-white.png
+
+      - name:
+          en-us: "Sun Yat-sen University"
+          zh-cn: "中山大学"
+          zh-hk: "中山大學"
+        url: https://www.sysu.edu.cn/
+        url_en: https://www.sysu.edu.cn/sysuen/
+        logo: /assets/img/university_logos/SYSU.png
+
+      - name:
+          en-us: "South China Normal University"
+          zh-cn: "华南师范大学"
+          zh-hk: "華南師範大學"
+        url: https://www.scnu.edu.cn/
+        url_en: https://english.scnu.edu.cn/
+        logo: /assets/img/university_logos/SCNU.png
+
+      - name:
+          en-us: "Quantum Science Center of Guangdong–Hong Kong–Macao Greater Bay Area"
+          zh-cn: "粤港澳大湾区量子科学中心"
+          zh-hk: "粵港澳大灣區量子科學中心"
+        url: https://www.qscgba.org.cn/
+        url_en: https://www.qscgba.org.cn/?lang=en-us
+        logo: /assets/img/university_logos/quantumsc.png
+
+      - name:
+          en-us: "Peng Cheng Laboratory"
+          zh-cn: "鹏城实验室"
+          zh-hk: "鵬城實驗室"
+        url: https://www.pcl.ac.cn/
+        logo: /assets/img/university_logos/PCL.png
+
+  - id: industry
+    title:
+      en-us: "Industry Partners"
+      zh-cn: "合作企业"
+      zh-hk: "合作企業"
+    items: []

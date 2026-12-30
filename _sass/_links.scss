@@ -1,0 +1,213 @@
+/*******************************************************************************
+ * Related links directory (rendered by _includes/link_directory.liquid)
+ *
+ * Scoped to .link-directory so no other page is affected. Cards reuse the
+ * faux-glass tokens from _glass.scss: no backdrop blur, no extra JS.
+ ******************************************************************************/
+
+.link-directory {
+  margin-top: 1.5rem;
+}
+
+.link-group {
+  margin-bottom: 2rem;
+}
+
+.link-group-header {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin-bottom: 0.85rem;
+  padding-left: 0.75rem;
+  border-left: 3px solid var(--global-theme-color);
+}
+
+.link-group-logo {
+  display: inline-flex;
+  align-items: center;
+  flex: 0 1 auto;
+  min-width: 0;
+
+  img {
+    display: inline-block;
+    max-height: 1.35rem;
+    max-width: 9rem;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+  }
+}
+
+.link-group-title {
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+.link-group-empty {
+  margin: 0;
+  padding: 0.7rem 0.9rem;
+  border: 1px dashed var(--glass-border-soft);
+  border-radius: 0.65rem;
+  color: var(--global-text-color-light);
+  font-size: 0.8rem;
+}
+
+.link-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+@media (max-width: 1199.98px) {
+  .link-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 767.98px) {
+  .link-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 575.98px) {
+  .link-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.link-card {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  min-width: 0;
+  min-height: 3.75rem;
+  padding: 0.7rem 0.8rem;
+  border: 1px solid var(--glass-border-soft);
+  border-radius: 0.65rem;
+  background-color: var(--glass-bg);
+  background-image: var(--glass-highlight);
+  background-repeat: no-repeat;
+  box-shadow: var(--glass-shadow);
+  color: var(--global-text-color);
+  text-decoration: none;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+
+  &:hover {
+    border-color: var(--global-theme-color);
+    color: var(--global-text-color);
+    text-decoration: none;
+    transform: translateY(-1px);
+  }
+}
+
+.link-card--placeholder {
+  border-style: dashed;
+  cursor: default;
+
+  &:hover {
+    border-color: var(--glass-border-soft);
+    transform: none;
+  }
+}
+
+.link-card--logo-only {
+  justify-content: center;
+  min-height: 4.25rem;
+  padding: 0.75rem 0.6rem;
+
+  img {
+    display: inline-block;
+    width: 100%;
+    height: 2.4rem;
+    max-width: 100%;
+    object-fit: contain;
+  }
+
+  .link-card-name {
+    font-size: 0.85rem;
+    text-align: center;
+    white-space: normal;
+  }
+}
+
+.link-card-mark {
+  flex: 0 0 2.1rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.1rem;
+  height: 2.1rem;
+  border: 1px solid var(--glass-border-soft);
+  border-radius: 0.4rem;
+  background-color: var(--glass-bg-strong);
+  color: var(--global-theme-color);
+  font-size: 0.95rem;
+  overflow: hidden;
+}
+
+.link-card-mark--logo {
+  flex: 0 1 4.2rem;
+  width: auto;
+  height: 1.5rem;
+  border: 0;
+  background-color: transparent;
+  overflow: visible;
+
+  img {
+    display: inline-block;
+    max-height: 1.5rem;
+    max-width: 4.2rem;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+  }
+}
+
+.link-card-text {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+}
+
+.link-card-name {
+  font-size: 0.9rem;
+  font-weight: 600;
+  line-height: 1.25;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.link-card-desc {
+  font-size: 0.75rem;
+  color: var(--global-text-color-light);
+  line-height: 1.25;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.link-card-arrow {
+  flex: 0 0 auto;
+  font-size: 0.7rem;
+  color: var(--global-theme-color);
+  opacity: 0.6;
+}
+
+.link-card:hover .link-card-arrow {
+  opacity: 1;
+}
+
+.link-card-label {
+  flex: 0 0 auto;
+  padding: 0.1rem 0.35rem;
+  border-radius: 0.3rem;
+  background-color: var(--glass-bg-strong);
+  color: var(--global-text-color-light);
+  font-size: 0.68rem;
+  white-space: nowrap;
+}
