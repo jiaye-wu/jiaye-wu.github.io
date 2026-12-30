@@ -343,6 +343,14 @@ groups:
         logo: /assets/img/university_logos/CityUHK-DG.png
 
       - name:
+          en-us: "Shanghai Jiao Tong University"
+          zh-cn: "上海交通大学"
+          zh-hk: "上海交通大學"
+        url: https://www.sjtu.edu.cn/
+        url_en: https://en.sjtu.edu.cn/
+        logo: /assets/img/university_logos/SJTU.png  
+      
+      - name:
           en-us: "Beihang University (BUAA)"
           zh-cn: "北京航空航天大学"
           zh-hk: "北京航空航天大學"
@@ -366,6 +374,14 @@ groups:
         url: https://www.scnu.edu.cn/
         url_en: https://english.scnu.edu.cn/
         logo: /assets/img/university_logos/SCNU.png
+
+      - name:
+          en-us: "University of Science and Technology Beijing"
+          zh-cn: "北京科技大学"
+          zh-hk: "北京科技大學"
+        url: https://www.ustb.edu.cn/
+        url_en: https://en.ustb.edu.cn/
+        logo: /assets/img/university_logos/USTB.png
 
       - name:
           en-us: "Quantum Science Center of Guangdong–Hong Kong–Macao Greater Bay Area"
