@@ -1,0 +1,421 @@
+# Curated repositories & resources directory (rendered by _includes/repo_directory.liquid)
+# Independent from _data/links.yml and from _data/repositories.yml (legacy trophies data).
+#
+# Rules to keep maintenance cheap:
+#   - Order is display order: groups and items are rendered exactly as listed, never sorted.
+#   - English group titles follow the site convention: lowercase first letter.
+#   - name / desc / label: language maps {en-us, zh-cn, zh-hk}; missing keys fall back to en-us.
+#   - url: shared by all three languages. Add url_en only when English has its own page.
+#   - icon: local Font Awesome (solid) name. Add icon_brand: true for brand icons.
+#   - Acknowledgements use [[link-key]] placeholders in prose; keys resolve under
+#     acknowledgements.links and render as compact inline tag chips.
+#   - To feature a lab member's repository, append a card under `lab` or `github_users`.
+
+groups:
+  - id: lab
+    title:
+      en-us: "lab's own code"
+      zh-cn: "组内代码"
+      zh-hk: "組內代碼"
+    icon: code
+    items:
+      - name:
+          en-us: "AcaRadar"
+          zh-cn: "AcaRadar"
+          zh-hk: "AcaRadar"
+        desc:
+          en-us: "Local-first Windows tool for tracking Google Scholar citations and publications"
+          zh-cn: "本地运行的谷歌学者引用指标与论文更新追踪工具"
+          zh-hk: "本地運行的谷歌學者引用指標與論文更新追蹤工具"
+        url: https://github.com/jiaye-wu/AcaRadar
+        icon: satellite-dish
+
+      - name:
+          en-us: "ExportMyPub"
+          zh-cn: "ExportMyPub"
+          zh-hk: "ExportMyPub"
+        desc:
+          en-us: "Local-first BibTeX publication manager and citation exporter"
+          zh-cn: "本地 BibTeX 论文管理与多格式引用导出工具"
+          zh-hk: "本地 BibTeX 論文管理與多格式引用導出工具"
+        url: https://github.com/jiaye-wu/ExportMyPub
+        icon: file-export
+
+      - name:
+          en-us: "QUICKphotonics"
+          zh-cn: "QUICKphotonics"
+          zh-hk: "QUICKphotonics"
+        desc:
+          en-us: "Quick UnIt Conversion Kit for photonics"
+          zh-cn: "光学快速单位转换套件"
+          zh-hk: "光學快速單位轉換套件"
+        url: https://github.com/jiaye-wu/QUICKphotonics
+        icon: ruler
+
+      - name:
+          en-us: "SSPROP-NFOL"
+          zh-cn: "SSPROP-NFOL"
+          zh-hk: "SSPROP-NFOL"
+        desc:
+          en-us: "Split-step Fourier propagation, NFOL flavor"
+          zh-cn: "NFOL 风格的分步傅里叶变换传播仿真程序"
+          zh-hk: "NFOL 風格的分步傅里葉變換傳播仿真程序"
+        url: https://github.com/jiaye-wu/SSPROP-NFOL
+        icon: wave-square
+
+      - name:
+          en-us: "SSPROP-NFOL DemoCode"
+          zh-cn: "SSPROP-NFOL 示例代码"
+          zh-hk: "SSPROP-NFOL 示例代碼"
+        desc:
+          en-us: "Sample codes for Agrawal's Nonlinear Fiber Optics"
+          zh-cn: "Agrawal《非线性光纤光学》配套示例代码"
+          zh-hk: "Agrawal《非線性光纖光學》配套示例代碼"
+        url: https://github.com/jiaye-wu/SSPROP-NFOL-DemoCode
+        icon: file-code
+
+      - name:
+          en-us: "GH-ScholarBot"
+          zh-cn: "GH-ScholarBot"
+          zh-hk: "GH-ScholarBot"
+        desc:
+          en-us: "Google Scholar statistics for this website"
+          zh-cn: "本网站的谷歌学术统计脚本"
+          zh-hk: "本網站的谷歌學術統計腳本"
+        url: https://github.com/jiaye-wu/GH-ScholarBot
+        icon: chart-line
+
+  - id: tools
+    title:
+      en-us: "scientific tools"
+      zh-cn: "科研工具"
+      zh-hk: "科研工具"
+    icon: flask
+    items:
+      - name:
+          en-us: "Engauge Digitizer"
+          zh-cn: "Engauge Digitizer"
+          zh-hk: "Engauge Digitizer"
+        desc:
+          en-us: "Extract numerical data from plots and figures"
+          zh-cn: "从数据图中获取数值"
+          zh-hk: "從數據圖中獲取數值"
+        url: https://github.com/akhuettel/engauge-digitizer
+        icon: magnifying-glass
+
+      - name:
+          en-us: "MIT MEEP"
+          zh-cn: "MIT MEEP"
+          zh-hk: "MIT MEEP"
+        desc:
+          en-us: "Free FDTD software for electromagnetic simulations"
+          zh-cn: "免费的时域有限差分（FDTD）电磁仿真软件"
+          zh-hk: "免費的時域有限差分（FDTD）電磁仿真軟件"
+        url: https://github.com/NanoComp/meep
+        icon: atom
+
+      - name:
+          en-us: "Photon Neuromorphics SDK"
+          zh-cn: "Photon Neuromorphics SDK"
+          zh-hk: "Photon Neuromorphics SDK"
+        desc:
+          en-us: "Silicon-photonic spiking neural networks with WebAssembly SIMD"
+          zh-cn: "支持 WebAssembly SIMD 加速与实时光学训练的硅光子脉冲神经网络库"
+          zh-hk: "支持 WebAssembly SIMD 加速與實時光學訓練的硅光子脈衝神經網絡庫"
+        url: https://github.com/danieleschmidt/Photon-Neuromorphics-SDK
+        icon: microscope
+
+      - name:
+          en-us: "Optical Layout Designer"
+          zh-cn: "Optical Layout Designer"
+          zh-hk: "Optical Layout Designer"
+        desc:
+          en-us: "Optical table layout designer with 3D view and power logging"
+          zh-cn: "光学平台布局设计、3D 预览与功率日志工具"
+          zh-hk: "光學平台佈局設計、3D 預覽與功率日誌工具"
+        url: https://github.com/FrankLyu/Optical-Layout-Designer
+        icon: compass-drafting
+
+  - id: writing
+    title:
+      en-us: "paper writing, presentations, and LaTeX"
+      zh-cn: "论文写作、演示和 LaTeX"
+      zh-hk: "論文寫作、演示和 LaTeX"
+    icon: file-lines
+    items:
+      - name:
+          en-us: "bibtex-tidy"
+          zh-cn: "bibtex-tidy"
+          zh-hk: "bibtex-tidy"
+        desc:
+          en-us: "Format and tidy your BibTeX database"
+          zh-cn: "格式化、整理 BibTeX 文献库"
+          zh-hk: "格式化、整理 BibTeX 文獻庫"
+        url: https://github.com/FlamingTempura/bibtex-tidy
+        icon: book
+
+      - name:
+          en-us: "pkuthss"
+          zh-cn: "pkuthss"
+          zh-hk: "pkuthss"
+        desc:
+          en-us: "LaTeX template for Peking University theses"
+          zh-cn: "北京大学学位论文 LaTeX 模板"
+          zh-hk: "北京大學學位論文 LaTeX 模板"
+        url: https://github.com/CasperVector/pkuthss
+        icon: graduation-cap
+
+      - name:
+          en-us: "EPFL thesis template"
+          zh-cn: "EPFL 学位论文模板"
+          zh-hk: "EPFL 學位論文模板"
+        desc:
+          en-us: "LaTeX template for EPFL theses"
+          zh-cn: "EPFL 学位论文 LaTeX 模板"
+          zh-hk: "EPFL 學位論文 LaTeX 模板"
+        url: https://github.com/glederrey/EPFL_thesis_template
+        icon: file-lines
+
+      - name:
+          en-us: "THU PPT Theme"
+          zh-cn: "清华大学 PPT 模板"
+          zh-hk: "清華大學 PPT 模板"
+        desc:
+          en-us: "Minimal Tsinghua University PowerPoint theme, with Pandoc support"
+          zh-cn: "清华大学简约主题 PPT 模板，支持 Pandoc"
+          zh-hk: "清華大學簡約主題 PPT 模板，支援 Pandoc"
+        url: https://github.com/atomiechen/THU-PPT-Theme
+        icon: file-powerpoint
+
+  - id: misc
+    title:
+      en-us: "other resources"
+      zh-cn: "其他资源"
+      zh-hk: "其他資源"
+    icon: layer-group
+    items:
+      - name:
+          en-us: "libpku"
+          zh-cn: "libpku"
+          zh-hk: "libpku"
+        desc:
+          en-us: "Course data and materials from Peking University"
+          zh-cn: "北京大学课程资料"
+          zh-hk: "北京大學課程資料"
+        url: https://github.com/lib-pku/libpku
+        icon: book-open
+
+      - name:
+          en-us: "PowerToys"
+          zh-cn: "PowerToys"
+          zh-hk: "PowerToys"
+        desc:
+          en-us: "Windows utilities: PowerRename, FancyZones, Quick Accent, etc."
+          zh-cn: "Windows 效率工具：PowerRename、FancyZones、快速重音等"
+          zh-hk: "Windows 效率工具：PowerRename、FancyZones、快速重音等"
+        url: https://github.com/microsoft/PowerToys
+        icon: screwdriver-wrench
+
+  - id: fonts
+    title:
+      en-us: "free / open-source fonts"
+      zh-cn: "免费/开源字体"
+      zh-hk: "免費/開源字體"
+    icon: font
+    items:
+      - name:
+          en-us: "Source Han Sans"
+          zh-cn: "思源黑体"
+          zh-hk: "思源黑體"
+        desc:
+          en-us: "by Adobe & Google"
+          zh-cn: "Adobe 与 Google"
+          zh-hk: "Adobe 與 Google"
+        url: https://github.com/adobe-fonts/source-han-sans
+        icon: font
+
+      - name:
+          en-us: "Source Han Serif"
+          zh-cn: "思源宋体"
+          zh-hk: "思源宋體"
+        desc:
+          en-us: "by Adobe & Google"
+          zh-cn: "Adobe 与 Google"
+          zh-hk: "Adobe 與 Google"
+        url: https://github.com/adobe-fonts/source-han-serif
+        icon: font
+
+      - name:
+          en-us: "Xiaomi MiSans"
+          zh-cn: "小米 MiSans"
+          zh-hk: "小米 MiSans"
+        desc:
+          en-us: "by Xiaomi HyperOS"
+          zh-cn: "小米澎湃 OS"
+          zh-hk: "小米澎湃 OS"
+        url: https://hyperos.mi.com/font/
+        icon: font
+
+      - name:
+          en-us: "OPPO Sans"
+          zh-cn: "OPPO Sans"
+          zh-hk: "OPPO Sans"
+        desc:
+          en-us: "by OPPO ColorOS"
+          zh-cn: "OPPO ColorOS"
+          zh-hk: "OPPO ColorOS"
+        url: https://www.coloros.com/article/A00000074/
+        icon: font
+
+      - name:
+          en-us: "Huawei HarmonyOS Sans"
+          zh-cn: "华为 HarmonyOS Sans"
+          zh-hk: "華為 HarmonyOS Sans"
+        desc:
+          en-us: "by Huawei HarmonyOS"
+          zh-cn: "华为鸿蒙 OS"
+          zh-hk: "華為鴻蒙 OS"
+        url: https://developer.huawei.com/consumer/cn/doc/design-guides/font-0000001828772001
+        icon: font
+
+      - name:
+          en-us: "Kinghwa Oldsong"
+          zh-cn: "京华老宋体"
+          zh-hk: "京華老宋體"
+        desc:
+          en-us: "by Te Li Wang"
+          zh-cn: "特里王"
+          zh-hk: "特里王"
+        url: https://zhuanlan.zhihu.com/p/637491623
+        icon: font
+
+  - id: github_users
+    title:
+      en-us: "related GitHub users"
+      zh-cn: "实验室相关 GitHub 用户"
+      zh-hk: "實驗室相關 GitHub 用戶"
+    icon: users
+    items:
+      - name:
+          en-us: "jiaye-wu"
+          zh-cn: "jiaye-wu"
+          zh-hk: "jiaye-wu"
+        desc:
+          en-us: "Group website and scientific tools"
+          zh-cn: "课题组网站和科研工具"
+          zh-hk: "課題組網站和科研工具"
+        url: https://github.com/jiaye-wu
+        icon: github
+        icon_brand: true
+
+      - name:
+          en-us: "TerenceWSK"
+          zh-cn: "TerenceWSK"
+          zh-hk: "TerenceWSK"
+        desc:
+          en-us: "Non-academic developments"
+          zh-cn: "非科研开发工作"
+          zh-hk: "非科研開發工作"
+        url: https://github.com/TerenceWSK
+        icon: github
+        icon_brand: true
+
+acknowledgements:
+  title:
+    en-us: "acknowledgements & open-source information"
+    zh-cn: "致谢及开源信息"
+    zh-hk: "致謝及開源信息"
+  links:
+    jekyll:
+      label: "Jekyll"
+      url: https://github.com/jekyll/jekyll
+      icon: gem
+    al-folio:
+      label: "al-folio"
+      url: https://github.com/alshedivat/al-folio
+      icon: layer-group
+    multi-language-al-folio:
+      label: "multi-language-al-folio"
+      url: https://github.com/george-gca/multi-language-al-folio
+      icon: language
+    GH-ScholarBot:
+      label: "GH-ScholarBot"
+      url: https://github.com/jiaye-wu/GH-ScholarBot
+      icon: chart-line
+    AcadHomepage:
+      label: "AcadHomepage"
+      url: https://github.com/RayeRen/acad-homepage.github.io
+      icon: book-open
+    GitHub-Pages:
+      label: "GitHub Pages"
+      url: https://pages.github.com/
+      icon: globe
+    Cloudflare-Pages:
+      label: "Cloudflare Pages"
+      url: https://pages.cloudflare.com/
+      icon: cloudflare
+      icon_brand: true
+    Cloudflare-CDN:
+      label: "Cloudflare CDN"
+      url: https://www.cloudflare.com/cdn/
+      icon: cloudflare
+      icon_brand: true
+    MiSans:
+      label:
+        en-us: "Xiaomi MiSans"
+        zh-cn: "小米 MiSans"
+        zh-hk: "小米 MiSans"
+      url: https://hyperos.mi.com/font/
+      icon: font
+    Source-Han-Sans:
+      label:
+        en-us: "Source Han Sans"
+        zh-cn: "思源黑体"
+        zh-hk: "思源黑體"
+      url: https://github.com/adobe-fonts/source-han-sans
+      icon: font
+    google-gemini:
+      label: "Google Gemini"
+      url: https://deepmind.google/models/gemini/
+      icon: robot
+    openai-chatgpt:
+      label: "OpenAI ChatGPT"
+      url: https://openai.com/chatgpt/overview/
+      icon: robot
+    xiaomi-mimo:
+      label: "Xiaomi MiMo"
+      url: https://mimo.xiaomi.com/
+      icon: robot
+    deepseek:
+      label:
+        en-us: "DeepSeek"
+        zh-cn: "深度求索 DeepSeek"
+        zh-hk: "深度求索 DeepSeek"
+      url: https://www.deepseek.com/en/
+      icon: robot
+    tencent-hy:
+      label:
+        en-us: "Tencent Hy"
+        zh-cn: "腾讯混元"
+        zh-hk: "騰訊混元"
+      url: https://hunyuan.tencent.com/
+      icon: robot
+  lines:
+    en-us:
+      - "This website is powered by [[jekyll]] with [[al-folio]] and [[multi-language-al-folio]] themes."
+      - "Google Scholar statistics by [[GH-ScholarBot]] derived from Jekyll theme [[AcadHomepage]]."
+      - "Hosted on [[GitHub-Pages]] and [[Cloudflare-Pages]], with global delivery by [[Cloudflare-CDN]]."
+      - "Typeface and fonts from [[MiSans]] and [[Source-Han-Sans]]."
+      - "Co-maintained by an old-school <em>Homo sapiens</em> (the PI, coding by hand) and generative AIs: [[google-gemini]], [[openai-chatgpt]], [[xiaomi-mimo]], [[deepseek]], and [[tencent-hy]]."
+    zh-cn:
+      - "本网站基于[[jekyll]]主题[[al-folio]]和[[multi-language-al-folio]]制作。"
+      - "谷歌学术统计由衍生自[[AcadHomepage]]主题的[[GH-ScholarBot]]项目实现。"
+      - "网站服务搭建于[[GitHub-Pages]]与[[Cloudflare-Pages]]上，并由[[Cloudflare-CDN]]提供全球分发。"
+      - "字形字体出自[[MiSans]]项目和[[Source-Han-Sans]]。"
+      - "本站由古法编程式能工智人（PI）与生成式人工智能（AI）[[google-gemini]]、[[openai-chatgpt]]、[[xiaomi-mimo]]、[[deepseek]]、[[tencent-hy]]共同维护。"
+    zh-hk:
+      - "本網站基於[[jekyll]]主題[[al-folio]]和[[multi-language-al-folio]]製作。"
+      - "谷歌學術統計由衍生自[[AcadHomepage]]主題的[[GH-ScholarBot]]項目實現。"
+      - "網站服務搭建於[[GitHub-Pages]]與[[Cloudflare-Pages]]上，並由[[Cloudflare-CDN]]提供全球分發。"
+      - "字形字體出自[[MiSans]]項目和[[Source-Han-Sans]]。"
+      - "本站由古法編程式能工智人（PI）與生成式人工智能（AI）[[google-gemini]]、[[openai-chatgpt]]、[[xiaomi-mimo]]、[[deepseek]]、[[tencent-hy]]共同維護。"

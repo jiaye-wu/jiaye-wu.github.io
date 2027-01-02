@@ -1,0 +1,182 @@
+/*******************************************************************************
+ * Curated repositories directory (rendered by _includes/repo_directory.liquid)
+ *
+ * Scoped to .repo-directory so no other page is affected. Cards reuse the
+ * faux-glass tokens from _glass.scss: no backdrop blur, no extra JS, no CDN.
+ ******************************************************************************/
+
+.repo-directory {
+  margin-top: 1.5rem;
+}
+
+.repo-group,
+.repo-ack {
+  margin-bottom: 2rem;
+}
+
+.repo-group-header {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin-bottom: 0.85rem;
+  padding-left: 0.75rem;
+  border-left: 3px solid var(--global-theme-color);
+}
+
+.repo-group-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--global-theme-color);
+  font-size: 1rem;
+}
+
+.repo-group-title {
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+.repo-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+@media (max-width: 1199.98px) {
+  .repo-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 767.98px) {
+  .repo-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 575.98px) {
+  .repo-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.repo-card {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  min-width: 0;
+  min-height: 3.75rem;
+  padding: 0.7rem 0.8rem;
+  border: 1px solid var(--glass-border-soft);
+  border-radius: 0.65rem;
+  background-color: var(--glass-bg);
+  background-image: var(--glass-highlight);
+  background-repeat: no-repeat;
+  box-shadow: var(--glass-shadow);
+  color: var(--global-text-color);
+  text-decoration: none;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+
+  &:hover {
+    border-color: var(--global-theme-color);
+    color: var(--global-text-color);
+    text-decoration: none;
+    transform: translateY(-1px);
+  }
+}
+
+.repo-card-mark {
+  flex: 0 0 2.1rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.1rem;
+  height: 2.1rem;
+  border: 1px solid var(--glass-border-soft);
+  border-radius: 0.4rem;
+  background-color: var(--glass-bg-strong);
+  color: var(--global-theme-color);
+  font-size: 0.95rem;
+}
+
+.repo-card-text {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+}
+
+.repo-card-name {
+  font-size: 0.9rem;
+  font-weight: 600;
+  line-height: 1.25;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.repo-card-desc {
+  font-size: 0.75rem;
+  color: var(--global-text-color-light);
+  line-height: 1.25;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.repo-card-arrow {
+  flex: 0 0 auto;
+  font-size: 0.7rem;
+  color: var(--global-theme-color);
+  opacity: 0.6;
+}
+
+.repo-card:hover .repo-card-arrow {
+  opacity: 1;
+}
+
+// Acknowledgements: original prose with links styled as compact inline tag chips.
+.repo-ack {
+  margin-top: 2.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--glass-border-soft);
+}
+
+.repo-ack-line {
+  margin: 0 0 0.5rem;
+  color: var(--global-text-color-light);
+  font-size: 0.85rem;
+  line-height: 1.9;
+}
+
+.repo-ack-tag {
+  display: inline-flex;
+  align-items: center;
+  vertical-align: middle;
+  gap: 0.3rem;
+  margin: 0 0.12rem;
+  padding: 0.08rem 0.45rem;
+  border: 1px solid var(--glass-border-soft);
+  border-radius: 999px;
+  background-color: var(--glass-bg);
+  color: var(--global-text-color);
+  font-size: 0.78rem;
+  line-height: 1.25;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: border-color 0.15s ease, color 0.15s ease;
+
+  i {
+    font-size: 0.7rem;
+    line-height: 1;
+    color: var(--global-theme-color);
+  }
+
+  &:hover {
+    border-color: var(--global-theme-color);
+    color: var(--global-text-color);
+    text-decoration: none;
+  }
+}
